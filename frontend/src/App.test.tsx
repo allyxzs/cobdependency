@@ -1,0 +1,1 @@
+import {render,screen} from '@testing-library/react'; import {describe,it,expect} from 'vitest'; import App from './App'; describe('App',()=>{it('renders upload action',()=>{render(<App/>);expect(screen.getByText('Adicionar fontes')).toBeInTheDocument();expect(screen.getByText('Seu mapa começa aqui')).toBeInTheDocument()})});
